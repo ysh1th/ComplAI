@@ -8,3 +8,9 @@ node_modules/
 *.egg-info/
 dist/
 build/
+
+# Local planning & design docs (never committed)
+docs/research/
+docs/superpowers/
+docs/handoff/
+.serena/
